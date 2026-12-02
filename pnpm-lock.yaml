@@ -171,11 +171,11 @@ importers:
         version: 3.0.0
     devDependencies:
       '@apollo/server':
-        specifier: 5.5.1
-        version: 5.5.1(graphql@17.0.2)(supports-color@8.1.1)
+        specifier: 5.5.2
+        version: 5.5.2(graphql@17.0.2)(supports-color@8.1.1)
       '@apollo/server-integration-testsuite':
-        specifier: 5.5.1
-        version: 5.5.1(@jest/globals@30.5.2(supports-color@8.1.1))(graphql-ws@6.3.0(crossws@0.4.17(srvx@1.0.8))(graphql@17.0.2))(graphql@17.0.2)(jest@30.5.2(@types/node@26.6.4)(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: 5.5.2
+        version: 5.5.2(@jest/globals@30.5.2(supports-color@8.1.1))(graphql-ws@6.3.0(crossws@0.4.17(srvx@1.0.8))(graphql@17.0.2))(graphql@17.0.2)(jest@30.5.2(@types/node@26.6.4)(supports-color@8.1.1))(supports-color@8.1.1)
       '@graphql-tools/schema':
         specifier: 10.1.3
         version: 10.1.3(graphql@17.0.2)
@@ -207,8 +207,8 @@ importers:
         specifier: 17.0.2
         version: 17.0.2
       graphql-subscriptions:
-        specifier: 3.0.0
-        version: 3.0.0(graphql@17.0.2)
+        specifier: 3.1.0
+        version: 3.1.0(graphql@17.0.2)
       graphql-ws:
         specifier: 6.3.0
         version: 6.3.0(crossws@0.4.17(srvx@1.0.8))(graphql@17.0.2)
@@ -271,16 +271,16 @@ packages:
     peerDependencies:
       graphql: 14.x || 15.x || 16.x
 
-  '@apollo/server-integration-testsuite@5.5.1':
-    resolution: {integrity: sha512-4eNEgCSCkp+5+T9CIIdfJ27BbY5vW9J3OzN9bvurXMFlwlf5IzX9z+IqB8oNI4SWGsYbSouoyYZO3lpN7lpB2w==}
+  '@apollo/server-integration-testsuite@5.5.2':
+    resolution: {integrity: sha512-mwgxIcy3QVwx4jQZfRamdE7LJ08sQX2HW+L+tKzYo92NjEqHuS+ZTpmV8jfVXna3UAMuA+7PvrPBtMpY5DOoaw==}
     engines: {node: '>=20'}
     peerDependencies:
       '@jest/globals': 29.x || 30.x
       graphql: ^16.11.0
       jest: 29.x || 30.x
 
-  '@apollo/server@5.5.1':
-    resolution: {integrity: sha512-Rn3g5TJQsMSUY23CWZTghWdBWyjX7dP1eaEBPkvmM2RHi82cDcpgTIkSCbGvtTUEGjwopLv1AAooU/n7iIZ20A==}
+  '@apollo/server@5.5.2':
+    resolution: {integrity: sha512-VTEEQdI2T6L5h9DFe/Bh75EBnGabqdFvYYbLjGwJ2G2kKik5gWINBpkK6vLfEwBaSgL2mBjd1o9GDBn+xde/AQ==}
     engines: {node: '>=20'}
     peerDependencies:
       graphql: ^16.11.0
@@ -549,14 +549,32 @@ packages:
   '@epic-web/invariant@1.0.0':
     resolution: {integrity: sha512-lrTPqgvfFQtR/eY/qkIzp98OGdNJu0m5ji3q/nJI8v3SXkRKEnWiOxMmbvcSoAIzv/cGiuvRy57k4suKQSAdwA==}
 
+  '@graphql-tools/merge@9.2.4':
+    resolution: {integrity: sha512-vV+8uWNWn0+OsqT0r22lZuoT0cTe6fBqBtpLHre2rriLjI/ZTrsOHmabLPTUOyzgFnRrS2PzFSYGL3zKL1Wj4Q==}
+    engines: {node: '>=16.0.0'}
+    peerDependencies:
+      graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+
   '@graphql-tools/merge@9.2.8':
     resolution: {integrity: sha512-OsCEmJ9RIMT4LB/1jBbyKHe7pMIlfGhLAQ0FVNaZqteydDUC+rTI9wZ+yaKqxQpPOFFycD+UtMhovg19lPq92Q==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
+  '@graphql-tools/schema@10.1.1':
+    resolution: {integrity: sha512-24jJghRxEW+SG1lbJ45Zg9HEZ8ZKS923ihbFjOicspFLpryxJkWp6gZJ7D8tCVaSAhli4x1+1wDPAfhT8mLqxg==}
+    engines: {node: '>=16.0.0'}
+    peerDependencies:
+      graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+
   '@graphql-tools/schema@10.1.3':
     resolution: {integrity: sha512-N1ZpzguxzqTy5fpurqWQ5BXyjirlrtvVLeSafsu+SCDNjDeRnVxf9n5PVbdgzwFPAmP/7NK9sq9UB/kyR8oFiw==}
+    engines: {node: '>=16.0.0'}
+    peerDependencies:
+      graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+
+  '@graphql-tools/utils@12.0.1':
+    resolution: {integrity: sha512-8YC6jn4xYDS6YTY6xDAgQAs/nGgvzRaIGHS8GeSfVItQzNK7Ms24CQtE3EJY+amvR+tBnhRSX0N83aGj+V/RIg==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
@@ -1648,6 +1666,10 @@ packages:
   '@vitest/spy@5.0.3':
     resolution: {integrity: sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg==}
 
+  '@whatwg-node/promise-helpers@1.3.2':
+    resolution: {integrity: sha512-Nst5JdK47VIl9UcGwtv2Rcgyn5lWtZ0/mhRQ4G8NN2isxpq2TO30iqHzmwoJycjWuyUfg3GFXqP/gFHXeV57IA==}
+    engines: {node: '>=16.0.0'}
+
   '@whatwg-node/promise-helpers@2.0.1':
     resolution: {integrity: sha512-ziVgm01A9irPLVBaUFei64qp771BrDXldbv5pY6kgFgNtA+7zq8ux6nj/6w8bELGH/+Ttnc76ox04HIjU8nqvg==}
     engines: {node: '>=22.15.0'}
@@ -2329,10 +2351,10 @@ packages:
     peerDependencies:
       graphql: '>=0.11 <=16'
 
-  graphql-subscriptions@3.0.0:
-    resolution: {integrity: sha512-kZCdevgmzDjGAOqH7GlDmQXYAkuHoKpMlJrqF40HMPhUhM5ZWSFSxCwD/nSi6AkaijmMfsFhoJRGJ27UseCvRA==}
+  graphql-subscriptions@3.1.0:
+    resolution: {integrity: sha512-lTSn6K98k2NIAOOvt86K0NBQ8sMNIyLoV7NgDcH3A41PZh7eGyO2/jT+p+c6994+XEP8SJ7zFwL3nDeIaxcR3Q==}
     peerDependencies:
-      graphql: ^15.7.2 || ^16.0.0
+      graphql: ^15.7.2 || ^16.0.0 || ^17.0.0
 
   graphql-tag@2.12.7:
     resolution: {integrity: sha512-xnE/NFzy+0eIesvAsREJZ284zTl/wYuBAvpsFSDhRGRdRHdnE90M21Q3xAWyYInb0J756c6x0pIQ62+vtvOs1Q==}
@@ -3630,11 +3652,11 @@ snapshots:
       '@apollo/utils.logger': 3.0.0
       graphql: 17.0.2
 
-  '@apollo/server-integration-testsuite@5.5.1(@jest/globals@30.5.2(supports-color@8.1.1))(graphql-ws@6.3.0(crossws@0.4.17(srvx@1.0.8))(graphql@17.0.2))(graphql@17.0.2)(jest@30.5.2(@types/node@26.6.4)(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@apollo/server-integration-testsuite@5.5.2(@jest/globals@30.5.2(supports-color@8.1.1))(graphql-ws@6.3.0(crossws@0.4.17(srvx@1.0.8))(graphql@17.0.2))(graphql@17.0.2)(jest@30.5.2(@types/node@26.6.4)(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@apollo/cache-control-types': 1.0.3(graphql@17.0.2)
       '@apollo/client': 3.14.1(graphql-ws@6.3.0(crossws@0.4.17(srvx@1.0.8))(graphql@17.0.2))(graphql@17.0.2)
-      '@apollo/server': 5.5.1(graphql@17.0.2)(supports-color@8.1.1)
+      '@apollo/server': 5.5.2(graphql@17.0.2)(supports-color@8.1.1)
       '@apollo/usage-reporting-protobuf': 4.1.2
       '@apollo/utils.createhash': 3.0.1
       '@apollo/utils.keyvaluecache': 4.0.0
@@ -3655,7 +3677,7 @@ snapshots:
       - subscriptions-transport-ws
       - supports-color
 
-  '@apollo/server@5.5.1(graphql@17.0.2)(supports-color@8.1.1)':
+  '@apollo/server@5.5.2(graphql@17.0.2)(supports-color@8.1.1)':
     dependencies:
       '@apollo/cache-control-types': 1.0.3(graphql@17.0.2)
       '@apollo/server-gateway-interface': 2.0.0(graphql@17.0.2)
@@ -3667,7 +3689,9 @@ snapshots:
       '@apollo/utils.logger': 3.0.0
       '@apollo/utils.usagereporting': 2.1.0(graphql@17.0.2)
       '@apollo/utils.withrequired': 3.0.0
-      '@graphql-tools/schema': 10.1.3(graphql@17.0.2)
+      '@graphql-tools/merge': 9.2.4(graphql@17.0.2)
+      '@graphql-tools/schema': 10.1.1(graphql@17.0.2)
+      '@graphql-tools/utils': 12.0.1(graphql@17.0.2)
       async-retry: 1.3.3
       body-parser: 2.4.0(supports-color@8.1.1)
       content-type: 1.0.5
@@ -3956,8 +3980,21 @@ snapshots:
 
   '@epic-web/invariant@1.0.0': {}
 
+  '@graphql-tools/merge@9.2.4(graphql@17.0.2)':
+    dependencies:
+      '@graphql-tools/utils': 12.1.0(graphql@17.0.2)
+      graphql: 17.0.2
+      tslib: 2.9.1
+
   '@graphql-tools/merge@9.2.8(graphql@17.0.2)':
     dependencies:
+      '@graphql-tools/utils': 12.1.0(graphql@17.0.2)
+      graphql: 17.0.2
+      tslib: 2.9.1
+
+  '@graphql-tools/schema@10.1.1(graphql@17.0.2)':
+    dependencies:
+      '@graphql-tools/merge': 9.2.8(graphql@17.0.2)
       '@graphql-tools/utils': 12.1.0(graphql@17.0.2)
       graphql: 17.0.2
       tslib: 2.9.1
@@ -3966,6 +4003,14 @@ snapshots:
     dependencies:
       '@graphql-tools/merge': 9.2.8(graphql@17.0.2)
       '@graphql-tools/utils': 12.1.0(graphql@17.0.2)
+      graphql: 17.0.2
+      tslib: 2.9.1
+
+  '@graphql-tools/utils@12.0.1(graphql@17.0.2)':
+    dependencies:
+      '@graphql-typed-document-node/core': 3.2.0(graphql@17.0.2)
+      '@whatwg-node/promise-helpers': 1.3.2
+      cross-inspect: 1.0.1
       graphql: 17.0.2
       tslib: 2.9.1
 
@@ -4795,6 +4840,10 @@ snapshots:
 
   '@vitest/spy@5.0.3': {}
 
+  '@whatwg-node/promise-helpers@1.3.2':
+    dependencies:
+      tslib: 2.9.1
+
   '@whatwg-node/promise-helpers@2.0.1':
     dependencies:
       tslib: 2.9.1
@@ -5477,7 +5526,7 @@ snapshots:
     dependencies:
       graphql: 17.0.2
 
-  graphql-subscriptions@3.0.0(graphql@17.0.2):
+  graphql-subscriptions@3.1.0(graphql@17.0.2):
     dependencies:
       graphql: 17.0.2
 
