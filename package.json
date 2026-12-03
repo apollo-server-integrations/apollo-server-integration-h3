@@ -49,7 +49,7 @@
     "graphql-ws": "6.4.3",
     "h3": "2.0.8",
     "jest": "30.5.2",
-    "oxfmt": "0.80.0",
+    "oxfmt": "0.81.0",
     "oxlint": "1.86.0",
     "oxlint-tsgolint": "7.0.2009",
     "tsdown": "0.23.7",
