@@ -87,7 +87,7 @@ async function toGraphqlRequest(event: H3Event): Promise<HTTPGraphQLRequest> {
   }
 }
 
-function normalizeHeaders(headers: Headers): HeaderMap {
+function normalizeHeaders(headers: Iterable<[string, string]>): HeaderMap {
   const headerMap = new HeaderMap()
   for (const [key, value] of headers) {
     headerMap.set(key, value)
