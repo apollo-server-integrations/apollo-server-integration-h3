@@ -35,7 +35,7 @@
   "devDependencies": {
     "@apollo/server": "5.5.3",
     "@apollo/server-integration-testsuite": "5.5.3",
-    "@graphql-tools/schema": "10.1.5",
+    "@graphql-tools/schema": "11.0.10",
     "@jest/globals": "30.5.2",
     "@swc/core": "1.16.22",
     "@swc/jest": "0.2.39",
