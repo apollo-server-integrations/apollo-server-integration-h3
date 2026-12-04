@@ -40,7 +40,7 @@
     "@swc/core": "1.16.22",
     "@swc/jest": "0.2.39",
     "@types/node": "26.6.4",
-    "@vitest/coverage-v8": "5.0.3",
+    "@vitest/coverage-v8": "5.1.2",
     "commit-and-tag-version": "13.5.0",
     "cross-env": "10.1.0",
     "crossws": "0.4.17",
@@ -54,7 +54,7 @@
     "oxlint-tsgolint": "7.0.2009",
     "tsdown": "0.23.7",
     "typescript": "7.0.2",
-    "vitest": "5.0.3"
+    "vitest": "5.1.2"
   },
   "peerDependencies": {
     "@apollo/server": "^4.1.1 || ^5.0.0",
