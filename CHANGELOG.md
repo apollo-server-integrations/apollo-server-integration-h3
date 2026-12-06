@@ -1,5 +1,32 @@
 # Changelog
 
+## [3.0.1](https://github.com/apollo-server-integrations/apollo-server-integration-h3/compare/v3.0.0...v3.0.1) (2026-12-06)
+
+
+### 🧹 Miscellaneous
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#417](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/417)) ([3183759](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/318375999b520634f6662604a92ca48998c512d7))
+* **deps:** update ad-m/github-push-action digest to 7fba727 ([#408](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/408)) ([70ac459](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/70ac4594d977d038a918303496bd9f5e81048549))
+* **deps:** update apollo graphql packages ([#409](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/409)) ([75bd9af](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/75bd9af6cce64529c39fd8119c94dfd2b2c91b0a))
+* **deps:** update apollo graphql packages to v5.5.3 ([#425](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/425)) ([7e0b6ee](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/7e0b6eebb17190ccd96b31f3de95f1267e97e9ae))
+* **deps:** update dependency @graphql-tools/schema to v11 ([#428](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/428)) ([30de8b0](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/30de8b0876c7fca3072d2a908020225f00caf264))
+* **deps:** update dependency @swc/core to v1.16.22 ([#412](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/412)) ([2d8051e](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/2d8051ebbbf7cef6b517ee987dbbdd0e1e538778))
+* **deps:** update dependency commit-and-tag-version to v13.5.0 ([#418](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/418)) ([37f9cc1](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/37f9cc1fe5f3b9b247ebb6b74591043da054a5dc))
+* **deps:** update dependency graphql-ws to v6.4.3 ([#420](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/420)) ([3978e6b](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/3978e6b1c7d1636f3402aebd154097b73a687169))
+* **deps:** update dependency h3 to v2.0.8 ([#413](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/413)) ([16d89cd](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/16d89cd6cb025f496348e7a7e5249462f08c5aa9))
+* **deps:** update dependency node to v24.23.0 ([#421](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/421)) ([004f08f](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/004f08fd5f72bd5314e66e3197ae9b06d39df666))
+* **deps:** update dependency node to v26 ([#429](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/429)) ([18c40b7](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/18c40b7650378cf59d3dc1036ffb163ddc369eba))
+* **deps:** update dependency oxfmt to v0.80.0 ([#422](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/422)) ([4011caa](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/4011caa3bd26b8a919a5d2ccb8e655f58798a44b))
+* **deps:** update dependency oxfmt to v0.81.0 ([#423](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/423)) ([0d1dac6](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/0d1dac6a83e3128a70b8b88e14690a777d5cd26c))
+* **deps:** update dependency oxlint to v1.96.0 ([#424](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/424)) ([70462cc](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/70462cc8bd2f3bd098002fedb7dc5652bdf56713))
+* **deps:** update dependency oxlint-tsgolint to v7.0.2009 ([#414](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/414)) ([3b56e70](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/3b56e70116e7f0d3169988cd4caf55303719eb80))
+* **deps:** update dependency tsdown to v0.23.7 ([#415](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/415)) ([175b2f1](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/175b2f16a25ed37ddc7574df788975ba4f1785bd))
+* **deps:** update dependency tsdown to v0.23.8 ([#431](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/431)) ([b3480b1](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/b3480b1bcb6b26932e5a3e32bdda3a2cafdf79b5))
+* **deps:** update pnpm to v12.25.1 ([#426](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/426)) ([23b1e59](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/23b1e590514e627199fda01db416fc9220e797fd))
+* **deps:** update pnpm to v12.26.0 ([#430](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/430)) ([72f80ad](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/72f80ad3d4d29c8431943b5e088a3d4c6c8f9b3f))
+* **deps:** update pnpm/action-setup action to v6.1.1 ([#416](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/416)) ([20325a0](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/20325a0e1d28009c3a55618c22d63d5470ebee65))
+* **deps:** update vitest monorepo to v5.1.2 ([#427](https://github.com/apollo-server-integrations/apollo-server-integration-h3/issues/427)) ([cbcfd09](https://github.com/apollo-server-integrations/apollo-server-integration-h3/commit/cbcfd091d0d015e5627af696508104df25f4e0ed))
+
 ## [3.0.0](https://github.com/apollo-server-integrations/apollo-server-integration-h3/compare/v2.0.3...v3.0.0) (2026-11-20)
 
 ### ⚠ BREAKING CHANGES
