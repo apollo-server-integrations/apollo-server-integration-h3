@@ -41,7 +41,7 @@
     "@swc/jest": "0.2.39",
     "@types/node": "26.6.11",
     "@vitest/coverage-v8": "5.1.2",
-    "commit-and-tag-version": "13.5.0",
+    "commit-and-tag-version": "13.6.3",
     "cross-env": "10.1.0",
     "crossws": "0.4.17",
     "graphql": "17.1.0",
