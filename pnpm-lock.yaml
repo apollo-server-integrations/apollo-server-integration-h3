@@ -196,8 +196,8 @@ importers:
         specifier: 5.5.5
         version: 5.5.5(@jest/globals@30.5.2(supports-color@8.1.1))(graphql-ws@6.4.3(crossws@0.4.17(srvx@1.0.11))(graphql@17.1.0))(graphql@17.1.0)(jest@30.5.2(@types/node@26.6.11)(supports-color@8.1.1))(supports-color@8.1.1)
       '@graphql-tools/schema':
-        specifier: 11.0.10
-        version: 11.0.10(graphql@17.1.0)
+        specifier: 11.0.12
+        version: 11.0.12(graphql@17.1.0)
       '@jest/globals':
         specifier: 30.5.2
         version: 30.5.2(supports-color@8.1.1)
@@ -585,8 +585,8 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/schema@11.0.10':
-    resolution: {integrity: sha512-6jzkaird7rhFR9KDjUXFtGOuAGfOfcFdINCSp5X5AnodImEnC3CYj0+YauYBGmo6jW93lCuIxCKy8jDqzH/drg==}
+  '@graphql-tools/schema@11.0.12':
+    resolution: {integrity: sha512-I1B2zAmyI5Ib4x46vAjniixzLCjoYorsOPO1CtG9Xqnf47Gso2pD/seTFN/w3ywbKX19SULjx8e9RXbHGcbkOA==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -4108,7 +4108,7 @@ snapshots:
       graphql: 17.1.0
       tslib: 2.9.1
 
-  '@graphql-tools/schema@11.0.10(graphql@17.1.0)':
+  '@graphql-tools/schema@11.0.12(graphql@17.1.0)':
     dependencies:
       '@graphql-tools/merge': 10.0.12(graphql@17.1.0)
       '@graphql-tools/utils': 13.2.4(graphql@17.1.0)
